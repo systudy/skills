@@ -24,6 +24,14 @@
   >
   > *Bilibili video → audio download → Whisper ASR → AI summary. Dual timeout fallback + resume.*
 
+### 🎨 设计与方法论 · Design & Methodology
+
+- **[tutorial-site-design](tutorial-site-design/)** — 教程站点设计方法论
+  > 从 xuanyuancode.com（轩辕的编程宇宙）提炼的设计模式：5步问题驱动教学法、新粗野主义视觉系统、
+  > 路线图可视化、问题驱动标题、四种内容类型的差异化信息架构。
+  >
+  > *Design patterns from xuanyuancode.com: 5-step teaching methodology, neo-brutalist design system, route-map visualization, question-driven titling, and content-type-specific IA.*
+
 ### 📊 股票分析 · Stock Analysis
 
 - **[cocodeemo/stock-roundtable](https://github.com/cocodeemo/stock-roundtable)** — 股票圆桌辩论（独立 repo）
